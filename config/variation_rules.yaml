@@ -1,0 +1,23 @@
+# Example variation rules configuration (simplified)
+type_A:
+  start_time:
+    rule_type: range
+    min: '07:00'
+    max: '09:30'
+    round_minutes: 15
+  break_duration_minutes:
+    rule_type: range
+    min: 15
+    max: 60
+  absence_pct:
+    rule_type: fixed
+    value: 0.03
+
+type_B:
+  start_time:
+    rule_type: range
+    min: '08:00'
+    max: '10:00'
+  absence_pct:
+    rule_type: fixed
+    value: 0.05
